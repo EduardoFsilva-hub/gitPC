@@ -1,0 +1,1 @@
+echo "Este ‚ um arquivo fict¡cio." 
